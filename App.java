@@ -31,7 +31,7 @@ public class App {
         }
         break;
 
-        case 2: // Sacar
+        case 2:
             System.out.print("Valor do saque: R$ ");
             double saque = leia.nextDouble();
 
